@@ -14,7 +14,7 @@
         </property>
 
         <property name="hibernate.connection.url">
-            jdbc:postgresql://localhost:5432/Empresa
+            jdbc:postgresql://localhost:5432/Empresa_construccion
         </property>
 
         <property name="hibernate.connection.username">
